@@ -1,0 +1,2 @@
+Best_params,CV_macro_F1,Test_accuracy,Test_macro_F1,Search_sec
+"{'model__max_depth': 10, 'model__min_samples_leaf': 10}",0.7606917066888553,0.7693333333333333,0.769611710116247,8.228318300000069
